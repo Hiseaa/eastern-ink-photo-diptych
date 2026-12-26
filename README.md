@@ -24,6 +24,22 @@ Transform a landscape, architecture, garden, travel, or quiet documentary photog
 
 Not intended for exact text reproduction, technical drafting, complex portrait work, or fully editable vector output.
 
+## 安装 / Installation
+
+从仓库复制 [eastern-ink-photo-diptych](./eastern-ink-photo-diptych/) 文件夹，或解压 [eastern-ink-photo-diptych.zip](./eastern-ink-photo-diptych.zip) 取得同名文件夹。将整个文件夹放进目标项目的 `.agents/skills/` 中。只需安装一份。
+
+Copy the [skill folder](./eastern-ink-photo-diptych/) from this repository or extract [the skill ZIP](./eastern-ink-photo-diptych.zip). Place the folder containing `SKILL.md` under `.agents/skills/` in your project. Install just one copy.
+
+检查入口路径 / Check the entry point:
+
+```text
+.agents/skills/eastern-ink-photo-diptych/SKILL.md
+```
+
+在项目中打开 Codex，输入 `$` 查找技能。若未显示，请检查是否多套了一层文件夹，然后重启 Codex。制作海报需要支持参考图编辑的图像工具。
+
+Open the project in Codex and type `$` to find the skill. If it is missing, check for a nested folder and restart Codex. The workflow requires an image editor that accepts the source photo as input.
+
 ## 使用方法 / Usage
 
 先附加一张源照片，再调用 Skill：
@@ -94,7 +110,6 @@ The result is a generated raster image. The Skill preserves photographic realism
 ```text
 eastern-ink-photo-diptych/
 ├── SKILL.md
-├── README.md
 └── agents/
     └── openai.yaml
 ```

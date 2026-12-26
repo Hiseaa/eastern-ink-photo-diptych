@@ -1,0 +1,4 @@
+interface:
+  display_name: "东方水墨摄影二分画"
+  short_description: "将照片制作成上部忠实摄影、下部东方极简水墨的竖版画册海报"
+  default_prompt: "Use $eastern-ink-photo-diptych to transform my photo into a restrained photographic and Eastern-ink diptych poster."
